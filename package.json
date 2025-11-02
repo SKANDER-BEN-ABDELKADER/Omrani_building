@@ -1,0 +1,25 @@
+{
+  "name": "omrani_building",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Desktop business management app (Electron + React + NestJS + Prisma)",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm -ws run build",
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "npm --workspace api run start:dev",
+    "dev:renderer": "npm --workspace @omrani/renderer run dev",
+    "dev:electron": "npm --workspace @omrani/electron run dev",
+    "format": "prettier -w .",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "eslint": "^9.9.0",
+    "prettier": "^3.3.3",
+    "tsx": "^4.19.0"
+  }
+}
